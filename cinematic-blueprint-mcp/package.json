@@ -17,7 +17,7 @@
   "author": "Owen",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "devDependencies": {
     "@types/node": "^20.19.27",
